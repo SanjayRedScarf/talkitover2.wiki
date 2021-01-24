@@ -1,4 +1,4 @@
-This guide will explain how you should proceed with starting a new feature/implementing something in the talk it over bot.
+This guide will explain how you should proceed with starting a new feature/implementing something in this repository.
 
 ## Step 1 - Readme
 
