@@ -1,5 +1,3 @@
-# Work Process
-
 This guide will explain how you should proceed with starting a new feature/implementing something in the talk it over bot.
 
 ## Step 1 - Readme
