@@ -71,9 +71,9 @@ Once clicked, you should see a page like the below:
 
 In the talkitover\_app.py file, to add triggers and responses, do the following:
 
-1. Add already used variable twice, once above and once in function
+1. Add "already used" variable twice, once above and once in function
 2. Add array of synonyms, stick to order in spreadsheet
-3. Globablize already used variable
+3. Globablize "already used" variable
 4. Add msg says variable
 5. checkusermessage() on array of synonyms, or specifc instructions based on spread sheet
 6. Add selectrandomresponse() if statement based on priority in spread sheet
